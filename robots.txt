@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andamiro789-wq.github.io/blog-hub/sitemap.xml
