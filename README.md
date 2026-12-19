@@ -19,9 +19,9 @@
 | `index.html` | 반응형 글 아카이브 페이지(검색·카테고리 필터 포함) |
 | `sitemap.xml` | 구글 서치 콘솔 제출용 사이트맵 |
 | `robots.txt` | 전체 허용 및 사이트맵 위치 안내 |
-| `.github/workflows/sync-rss.yml` | 매일 09:00·21:00(KST) 자동 갱신 워크플로 |
+| `github-workflow-sync-rss.yml.txt` | `.github/workflows/sync-rss.yml` 로 옮겨야 할 자동 갱신 워크플로 내용(매일 09:00·21:00 KST) |
 
-> 워크플로 파일이 권한 문제로 저장소에 올라가지 못한 경우, 같은 내용을 루트의 `github-workflow-sync-rss.yml.txt` 에 보관해 두었습니다. GitHub 웹 편집기에서 `.github/workflows/sync-rss.yml` 경로로 새 파일을 만들어 붙여넣으면 됩니다.
+> **자동 갱신 워크플로 상태**: GitHub 연결 앱에 `workflows` 권한이 없어 `.github/workflows/sync-rss.yml` 파일은 푸시가 거부되었습니다(`refusing to allow a GitHub App to create or update workflow ... without workflows permission`). 대신 같은 내용을 루트의 `github-workflow-sync-rss.yml.txt` 에 보관해 두었습니다. 자동 갱신을 켜려면 GitHub 웹에서 **Add file → Create new file** 로 `.github/workflows/sync-rss.yml` 파일을 만들고 이 텍스트 파일의 내용을 그대로 붙여넣어 커밋하세요.
 
 ## 동작 방식
 
