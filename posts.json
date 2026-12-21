@@ -6,9 +6,30 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 100,
-  "latest": "2026-12-20T13:07:29+09:00",
+  "count": 101,
+  "latest": "2026-12-21T09:43:53+09:00",
   "posts": [
+    {
+      "log_no": "224524685234",
+      "title": "반도체는 쉬었는데 조선·건설이 뛰었다? 코스피 순환매 이유와 연말 수급 지도",
+      "url": "https://blog.naver.com/fintech-andamiro/224524685234",
+      "published": "2026-12-21T09:43:53+09:00",
+      "date": "2026-12-21",
+      "category": "국내주식 시장·섹터·배당 정리",
+      "category_no": "",
+      "summary": "반도체가 멈춘 날 조선과 건설이 뛰었습니다. 직장인 투자자는 지수보다 수급의 방향을 먼저 점검해야 합니다. 목차 12월 18일 코스피 5,150.48, 장중 5,236까지 올랐다가 보합 마감 외국인 11거래일 순매도 vs 기관 순매수, 수급 지도 반도체가 쉬는 사이…",
+      "tags": [
+        "코스피",
+        "순환매",
+        "조선주",
+        "건설주",
+        "외국인수급",
+        "기관수급",
+        "반도체주",
+        "연말증시"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjA4/MDAxNzk3ODExODY1ODM5.XNTBan26qVQJnnG10Yxa5HujWakONMAg4t7ieKfGJdMg.cz-7JABGhvyw5-0Ak4fMeFMH7UQYVQnEd494hX-wLW4g.PNG/no1-naver-1.png?type=s3"
+    },
     {
       "log_no": "224523786110",
       "title": "2027년 1월 1일부터 서울 25개 구·경기 12곳 토지거래허가구역, 집 사기 전 확인할 것",
