@@ -6,9 +6,219 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 109,
-  "latest": "2026-12-22T09:46:49+09:00",
+  "count": 119,
+  "latest": "2026-12-22T16:18:37+09:00",
   "posts": [
+    {
+      "log_no": "224526672421",
+      "title": "부이 AI(Vooy) 초대코드 가입 방법과 사용법, 검색·예약·전화까지 되는 AI 비서",
+      "url": "https://blog.naver.com/fintech-andamiro/224526672421",
+      "published": "2026-12-22T16:18:37+09:00",
+      "date": "2026-12-22",
+      "category": "무료 AI툴·보안·IT 용어",
+      "category_no": "79",
+      "summary": "부이 AI(vooy)는 메신저처럼 대화해 검색·비교·예약·전화까지 맡기는 국내 AI 에이전트입니다. 2026년 12월 22일 기준 초대코드 가입 방법과 기능을 정리했습니다.",
+      "tags": [
+        "부이AI",
+        "부이초대코드",
+        "부이초대링크",
+        "부이사용법",
+        "부이가입방법",
+        "VooyAI",
+        "AI비서",
+        "AI에이전트"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjAx/MDAxNzk3OTIzNTg2NDAw.5dlgEs0smRe4tWBPACLSAJBv6_gbiP415ZO8A67udvcg._EghWwAFHUDfXAwsKRBHCBfM-doBClkZOvNdIGuffJ8g.PNG/vooy_1.png?type=s3"
+    },
+    {
+      "log_no": "224526259787",
+      "title": "면허증에 12월 31일까지라고 적혀 있는데, 생일이 7월 이후면 안 가도 될까?",
+      "url": "https://blog.naver.com/fintech-andamiro/224526259787",
+      "published": "2026-12-22T11:27:41+09:00",
+      "date": "2026-12-22",
+      "category": "자동차·모빌리티 관리 백과",
+      "category_no": "81",
+      "summary": "올해가 갱신 해라면, 면허증에 12월 31일로 표시된 상반기 생일자는 12월 31일까지이고, 7월 이후 생일자는 마감이 내년으로 넘어갈 수 있습니다.",
+      "tags": [
+        "운전면허갱신",
+        "면허갱신기간",
+        "운전면허",
+        "적성검사",
+        "갱신과태료",
+        "도로교통법",
+        "면허갱신마감",
+        "생일기준갱신"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTg1/MDAxNzk3OTA2MzYzOTAw.pnbrsMurmegsgtIO51pAUK6zAo3neQE24mA1VCwVJ8Ug.yHY4b1qHOJ7eaoUnOEHFU1ng_btD2dFyN2S92lnJTeAg.PNG/p12_1.png?type=s3"
+    },
+    {
+      "log_no": "224526251842",
+      "title": "내 차 리콜 대상인지 차량번호만으로 확인하는 법, 포터2·봉고3 EV 포함",
+      "url": "https://blog.naver.com/fintech-andamiro/224526251842",
+      "published": "2026-12-22T11:22:49+09:00",
+      "date": "2026-12-22",
+      "category": "자동차·모빌리티 관리 백과",
+      "category_no": "81",
+      "summary": "내 차가 리콜 대상인지는 자동차리콜센터에서 차량번호나 차대번호 하나만 넣으면 바로 확인할 수 있습니다. 1. 이번 리콜, 얼마나 큰 규모인가 국토교통부는 2026년 12월 3일, 현대자동차·기아·케이지모빌리티·에프엘오토코리아·폭스바겐그룹코리아 등 5개사에서…",
+      "tags": [
+        "자동차리콜",
+        "리콜대상조회",
+        "포터2",
+        "봉고3EV",
+        "자동차리콜센터",
+        "차량번호조회",
+        "국토교통부",
+        "리콜시정조치"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjA0/MDAxNzk3OTA1ODkzNzkx.sslpoBJgx23K6yyfllvSXggRAJYVm2id27M0hHKlSbwg.mDYy9jzbCv6KhFzrzbKq1YNpdISb_2f1E5UBlrkuUZYg.PNG/p11_1.png?type=s3"
+    },
+    {
+      "log_no": "224526241956",
+      "title": "갤럭시 보안 패치 날짜가 11월이면 지금 업데이트해야 할까?",
+      "url": "https://blog.naver.com/fintech-andamiro/224526241956",
+      "published": "2026-12-22T11:16:44+09:00",
+      "date": "2026-12-22",
+      "category": "스마트 디지털·AI 해결사",
+      "category_no": "71",
+      "summary": "패치 날짜가 2026년 11월 이하이면 12월 수정분이 아직 없습니다. 설정에서 업데이트가 올라왔는지 확인해 설치하세요. 1. 패치 날짜가 11월이면 무슨 뜻인가요 갤럭시 설정에 표시되는 보안 패치 수준은 날짜로 적혀 있습니다.",
+      "tags": [
+        "갤럭시",
+        "보안업데이트",
+        "갤럭시업데이트",
+        "안드로이드보안",
+        "삼성SMR",
+        "스마트폰보안",
+        "보안패치",
+        "갤럭시설정"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjAz/MDAxNzk3OTA1NjY2OTI4._YBmgbCx-yd3wky_nT6N5-jjL7urmGuoMUdexsnHXbsg.xii6RlyeyR45Hb2DLT8F8VUAN-NQq79VlnrAoO_MVQog.PNG/p10_1.png?type=s3"
+    },
+    {
+      "log_no": "224526233898",
+      "title": "교통 과태료 문자 왔는데 진짜일까? 경찰청은 문자로 안 보낸다",
+      "url": "https://blog.naver.com/fintech-andamiro/224526233898",
+      "published": "2026-12-22T11:11:42+09:00",
+      "date": "2026-12-22",
+      "category": "스마트 디지털·AI 해결사",
+      "category_no": "71",
+      "summary": "교통 과태료 고지는 일반 문자로 오지 않습니다. 링크가 붙은 문자는 누르지 말고 공식 사이트에서 직접 조회하세요. 1. 문자 링크를 누르기 전에 멈춰야 하는 이유 운전을 하다 보면 속도위반이나 신호위반 고지가 왔을지 늘 신경이 쓰입니다.",
+      "tags": [
+        "교통과태료",
+        "과태료문자",
+        "스미싱",
+        "경찰청",
+        "교통민원24",
+        "이파인",
+        "전자고지",
+        "카카오톡고지"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTcz/MDAxNzk3OTA1MTc2OTM4.NrFhBHYkEERL9Pw87_kKXhvrc5gM5pOJJZ9G28p7-ecg.BZwhu5VjhEqgsMk7bjdFuR4PKjGpO7HIW91vVHaJGCIg.PNG/p9_1.png?type=s3"
+    },
+    {
+      "log_no": "224526222498",
+      "title": "컴활 필기 접수 12월 25일 마감, 올해 볼까 2027년 새 기준으로 볼까?",
+      "url": "https://blog.naver.com/fintech-andamiro/224526222498",
+      "published": "2026-12-22T11:04:30+09:00",
+      "date": "2026-12-22",
+      "category": "생활비·건강·커리어 해결사",
+      "category_no": "76",
+      "summary": "결론부터 말하면, 필기 준비가 거의 끝났다면 12월 25일 접수 마감 전에 올해 시험을 잡는 편이 낫습니다. 이제 시작하는 단계라면 2027년 새 출제기준 자료로 준비하는 편이 안전합니다.",
+      "tags": [
+        "컴활",
+        "컴활필기",
+        "컴퓨터활용능력",
+        "컴활시험일정",
+        "컴활접수",
+        "컴활2027",
+        "대한상공회의소",
+        "자격증시험"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTcy/MDAxNzk3OTA0ODI0MDYw.9xR8qSZ7_YMMDyMOYIJGwNHDr5cET0gGh_GELt8pQh8g.myMDKKFGgKLP0kJPRefPlcZCJSWYSalHQ1SthL3oSB8g.PNG/p8_1.png?type=s3"
+    },
+    {
+      "log_no": "224526200329",
+      "title": "에너지바우처 난방비 지원, 12월 31일 넘기면 올해 몫이 사라질까?",
+      "url": "https://blog.naver.com/fintech-andamiro/224526200329",
+      "published": "2026-12-22T10:49:36+09:00",
+      "date": "2026-12-22",
+      "category": "생활비·건강·커리어 해결사",
+      "category_no": "76",
+      "summary": "결론부터 말하면, 2026년 에너지바우처 신청은 12월 31일에 닫힙니다. 대상인데 아직 신청하지 않았다면 올해 몫을 받으려면 그 전에 신청해야 합니다.",
+      "tags": [
+        "에너지바우처",
+        "난방비지원",
+        "에너지바우처신청",
+        "에너지바우처대상",
+        "겨울난방비",
+        "복지로신청",
+        "행정복지센터",
+        "에너지바우처금액"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjY0/MDAxNzk3OTAzNTU5NzYx.NmfMbDXhLBn9mNgknSJrk_BHrA_cZHsI4D65abP81v8g.B2zNzxE-Rs_rQboi11NVrUjCKtBA3RJoNgqiMvjWfowg.PNG/p7_1.png?type=s3"
+    },
+    {
+      "log_no": "224526170295",
+      "title": "버팀목 전세대출 순자산 기준이 3억 7,400만 원으로, 접수일이 12월 31일이냐 1월 1일이냐",
+      "url": "https://blog.naver.com/fintech-andamiro/224526170295",
+      "published": "2026-12-22T10:28:48+09:00",
+      "date": "2026-12-22",
+      "category": "부동산·청약·대출",
+      "category_no": "69",
+      "summary": "버팀목 전세자금대출의 순자산 기준이 2027년 1월 1일 접수분부터 3억 4,500만 원에서 3억 7,400만 원으로 올라가요. 기준은 신청일이나 계약일이 아니라 접수일이에요.",
+      "tags": [
+        "버팀목전세자금대출",
+        "버팀목대출",
+        "순자산기준",
+        "주택도시기금",
+        "전세대출",
+        "전세자금대출",
+        "전자계약우대",
+        "2027전세대출"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfNDYg/MDAxNzk3OTAyODA1MjI2.B6X9oo8osUex67aHNQCpeB-E0C-VI08b4a0bUfOXoz4g._uZ3YExJqK6DsPrWEDxSoK40B221Ul_WK-cTBPZFuCwg.PNG/p6_1.png?type=s3"
+    },
+    {
+      "log_no": "224526160891",
+      "title": "맞벌이 카드값, 12월 31일까지 누구 카드로 써야 공제가 커질까?",
+      "url": "https://blog.naver.com/fintech-andamiro/224526160891",
+      "published": "2026-12-22T10:22:11+09:00",
+      "date": "2026-12-22",
+      "category": "세금·연말정산·환급 팁",
+      "category_no": "6",
+      "summary": "올해 연말정산 카드 공제는 12월 31일까지 쓴 금액이 기준이에요. 맞벌이 부부라면 남은 지출을 누구 카드로 결제하느냐에 따라 받는 공제액이 달라져요. 규칙은 단순해서 숫자 한 번만 비교하면 돼요. 부부는 합산하지 않고 각자 계산한다는 점부터 시작해요.",
+      "tags": [
+        "신용카드소득공제",
+        "맞벌이연말정산",
+        "연말정산",
+        "카드공제",
+        "총급여25퍼센트",
+        "체크카드공제",
+        "연말정산팁",
+        "12월카드사용"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjM0/MDAxNzk3OTAyMjkxNzM0.CGr4cIn1DVjFgZlN-TGyjTGS8vfw_zA302O4XjHtLnog.gHQR53nuTKK53NdooyPBhoumvRsLD_-0feT1FZ7hoFkg.PNG/p5_1.png?type=s3"
+    },
+    {
+      "log_no": "224526135898",
+      "title": "소상공인 경영안정 바우처 25만 원, 12월 31일 18시 마감 전에 확인할 5가지",
+      "url": "https://blog.naver.com/fintech-andamiro/224526135898",
+      "published": "2026-12-22T10:03:50+09:00",
+      "date": "2026-12-22",
+      "category": "정부 지원금·복지 혜택",
+      "category_no": "27",
+      "summary": "소상공인 경영안정 바우처의 신청 마감이 12월 31일(목) 18시로 정해졌어요. 25만 원을 전기·가스·수도요금, 4대 보험료, 차량 연료비 등에 쓸 수 있는 지원이에요.",
+      "tags": [
+        "소상공인바우처",
+        "경영안정바우처",
+        "소상공인지원금",
+        "소상공인24",
+        "25만원지원",
+        "바우처신청",
+        "소상공인지원",
+        "연말마감"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTYw/MDAxNzk3OTAwNTM5NjUw.tPq48zsgRHQNv_paYshgcEmg0fue4lY5H7X7CT817H8g.fCKJXB_1gFZPafmUnobslpzgHz1OmVqs91Dznz74sGog.PNG/p4_1.png?type=s3"
+    },
     {
       "log_no": "224526113761",
       "title": "수출 789억 달러인데 환율은 1,332원, 숫자 두 개를 같이 읽는 법",
