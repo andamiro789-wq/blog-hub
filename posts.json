@@ -6,9 +6,72 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 106,
-  "latest": "2026-12-21T12:33:22+09:00",
+  "count": 109,
+  "latest": "2026-12-22T09:46:49+09:00",
   "posts": [
+    {
+      "log_no": "224526113761",
+      "title": "수출 789억 달러인데 환율은 1,332원, 숫자 두 개를 같이 읽는 법",
+      "url": "https://blog.naver.com/fintech-andamiro/224526113761",
+      "published": "2026-12-22T09:46:49+09:00",
+      "date": "2026-12-22",
+      "category": "거시경제 지표·금리·금융 상식",
+      "category_no": "68",
+      "summary": "12월 1~20일 수출이 788억 5,800만 달러로 같은 기간 기준 역대 최대를 기록했어요. 같은 날 원/달러 환율은 1,332.4원으로 내려왔어요. 두 숫자가 어떻게 연결되는지, 그리고 아직 단정하면 안 되는 부분은 무엇인지 사실과 해석을 나눠서 정리했어요.",
+      "tags": [
+        "12월수출",
+        "관세청수출입현황",
+        "반도체수출",
+        "원달러환율",
+        "무역수지",
+        "코스피",
+        "수출입통계",
+        "거시경제"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTUw/MDAxNzk3OTAwMjAyODIw.AEgKsMvoN2zLz8icTEDFO41tKO_G7ZaQAjv0i6OPaMIg.tyRy4Gycda9H4klsLqt_WtC2-6gVIjPEFAmzQCXNtUMg.PNG/p3_1.png?type=s3"
+    },
+    {
+      "log_no": "224526105608",
+      "title": "테슬라 FSD 유럽 표결은 통과했는데 왜 아직 못 쓸까? 남은 절차 정리",
+      "url": "https://blog.naver.com/fintech-andamiro/224526105608",
+      "published": "2026-12-22T09:40:24+09:00",
+      "date": "2026-12-22",
+      "category": "해외주식·미국 ETF·서학개미",
+      "category_no": "64",
+      "summary": "테슬라의 주행 보조 기능이 12월 15일 EU 회원국 표결을 통과했어요. 그런데 오늘 바로 쓸 수 있는 건 아니에요. 표결 뒤에 공식 채택, 번역, 관보 게재, 소프트웨어 배포가 남아 있어서 어디까지 확정이고 무엇이 아직 전망인지 나눠서 정리했어요.",
+      "tags": [
+        "테슬라",
+        "테슬라FSD",
+        "TAD",
+        "유럽자율주행",
+        "EU승인",
+        "테슬라구독",
+        "서학개미",
+        "주행보조시스템"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMzgg/MDAxNzk3ODk5ODc2NDU2.FGNyJ-mN_dLi0-TnqIs-FnZsQQFn1pNFv9gA9VDS0Ksg.Y5zzKc_QVyiDN9EYFxELBi4AmqJ8NiHRUskqPuxeDdEg.PNG/p2_1.png?type=s3"
+    },
+    {
+      "log_no": "224526097344",
+      "title": "데스틴파워 오늘 코스닥 상장, 공모가 6,000원이 밴드 하단보다 낮은 이유",
+      "url": "https://blog.naver.com/fintech-andamiro/224526097344",
+      "published": "2026-12-22T09:33:43+09:00",
+      "date": "2026-12-22",
+      "category": "국내주식 시장·섹터·배당 정리",
+      "category_no": "11",
+      "summary": "데스틴파워(273940)가 오늘 12월 22일(화) 코스닥에 상장해요. 확정 공모가는 6,000원으로 희망 밴드 8,000~11,000원의 하단보다 25% 낮아요.",
+      "tags": [
+        "데스틴파워",
+        "데스틴파워상장",
+        "공모주",
+        "코스닥신규상장",
+        "공모가6000원",
+        "상장일유통물량",
+        "보호예수",
+        "신규상장주"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTE1/MDAxNzk3ODk5Mjk2MDEx.XcUv8i-uKLWbt1P3XorHigXvnNY8B5J0Z6DN1JZAKS0g.S7Ixhk115BeGqZuEcfR2lDvmNAozeMdAZnDUDrhjslMg.PNG/p1_1.png?type=s3"
+    },
     {
       "log_no": "224524928292",
       "title": "눈 안 왔는데 차가 미끄러졌다? 겨울 도로살얼음 12월 사고 42%와 안전운전 수칙",
