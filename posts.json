@@ -6,9 +6,93 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 133,
-  "latest": "2026-12-23T17:19:52+09:00",
+  "count": 137,
+  "latest": "2026-12-24T09:44:53+09:00",
   "posts": [
+    {
+      "log_no": "224528932485",
+      "title": "근원 PCE 3.4%에도 나스닥 1.14% 상승, 산타랠리는 오늘부터인가?",
+      "url": "https://blog.naver.com/fintech-andamiro/224528932485",
+      "published": "2026-12-24T09:44:53+09:00",
+      "date": "2026-12-24",
+      "category": "해외주식·미국 ETF·서학개미",
+      "category_no": "64",
+      "summary": "미국 증시가 12월 23일(현지 시간) 하루 만에 반등했습니다. 나스닥은 1.14% 오른 25,028.96, S&P500은 0.82% 오른 7,378.44, 다우는 0.65% 오른 50,106.46으로 마감했습니다.",
+      "tags": [
+        "나스닥",
+        "근원PCE",
+        "산타랠리",
+        "미국증시",
+        "연준",
+        "크리스마스증시",
+        "미국ETF",
+        "서학개미"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMjc2/MDAxNzk4MDcyNDg4NTY5.IUtt3JOwySiwZo17lp36qIQhAf-HN_jXCb59pKozf9Qg.WtpfKZtE7Czjf3jPT-pMJVdkC2oNNI2DuEBq4plyQOsg.PNG/p2_1.png?type=s3"
+    },
+    {
+      "log_no": "224528917951",
+      "title": "청약통장 소득공제 최대 120만 원, 12월 31일까지 납입분이 올해 공제입니다",
+      "url": "https://blog.naver.com/fintech-andamiro/224528917951",
+      "published": "2026-12-24T09:32:50+09:00",
+      "date": "2026-12-24",
+      "category": "부동산·청약·대출",
+      "category_no": "69",
+      "summary": "주택청약종합저축 납입금의 소득공제는 올해 1월 1일부터 12월 31일 사이에 입금한 금액이 기준입니다. 연 납입액 300만 원까지의 40%를 공제해 최대 120만 원입니다.",
+      "tags": [
+        "주택청약종합저축",
+        "청약통장소득공제",
+        "소득공제120만원",
+        "무주택확인서",
+        "연말정산",
+        "청약통장",
+        "무주택세대주",
+        "소득공제"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMTMx/MDAxNzk4MDcxNjc3Nzc3.b2T6Tc6sLwk2q4A_jPyZCuZp7ViOJVASB2NlCO_citwg.pNcLy9zsgZJk0sO8huOPOgzQ0OJ1O4SzfVzcSlPuQqsg.PNG/p6_1.png?type=s3"
+    },
+    {
+      "log_no": "224528901828",
+      "title": "제논 오늘 상장, 공모가 8,000원인데 기관 확약 0.16%면 첫날 뭐가 갈리나?",
+      "url": "https://blog.naver.com/fintech-andamiro/224528901828",
+      "published": "2026-12-24T09:18:50+09:00",
+      "date": "2026-12-24",
+      "category": "국내주식 시장·섹터·배당 정리",
+      "category_no": "11",
+      "summary": "제논(0158J0)이 오늘 12월 24일 코스닥에 상장합니다. 확정 공모가는 8,000원으로 희망 밴드 9,700~12,200원의 하단보다 17.5% 낮습니다.",
+      "tags": [
+        "제논",
+        "제논상장",
+        "공모주",
+        "코스닥신규상장",
+        "공모가8000원",
+        "상장일유통물량",
+        "의무보유확약",
+        "신규상장주"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfOTgg/MDAxNzk4MDcwNzY0MjQ5.2whtbZf7pU1B-VhvvJea_3Klj5FN0yI_G0oj_uqFLBgg.PfWzjtldh58JJFq60Ff11hMYxAhib04GbCcEVAszSnUg.PNG/p1_1.png?type=s3"
+    },
+    {
+      "log_no": "224528885249",
+      "title": "코스피 5,223 반등했는데 삼성전자·SK하이닉스는 왜 갈렸나?",
+      "url": "https://blog.naver.com/fintech-andamiro/224528885249",
+      "published": "2026-12-24T09:03:50+09:00",
+      "date": "2026-12-24",
+      "category": "거시경제 지표·금리·금융 상식",
+      "category_no": "68",
+      "summary": "코스피가 12월 23일 0.97% 오른 5,223.44로 마감하며 5,200선을 회복했습니다. 반면 코스닥은 0.50% 내린 740.53이었습니다. 같은 반도체 대장주끼리도 엇갈렸습니다. 삼성전자는 1.06% 올랐고 SK하이닉스는 0.42% 내렸습니다.",
+      "tags": [
+        "코스피",
+        "삼성전자",
+        "SK하이닉스",
+        "반도체",
+        "원달러환율",
+        "소비자심리지수",
+        "기관순매수",
+        "증시마감"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMjM1/MDAxNzk4MDY5ODM3ODU3.a4dmHaqlueJv1-yTPktnRAYJusevZHRbVGKBIHSj2tIg.1imcDhpd2XHJ0AzNWCyuyU7dBSEX3u61HV1EoY4cLTgg.PNG/p3_1.png?type=s3"
+    },
     {
       "log_no": "224528182851",
       "title": "숙취운전도 음주운전, 다음 날 아침 운전 전 체크리스트",
