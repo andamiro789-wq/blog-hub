@@ -6,9 +6,135 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 147,
-  "latest": "2026-12-24T14:16:59+09:00",
+  "count": 153,
+  "latest": "2026-12-28T16:47:08+09:00",
   "posts": [
+    {
+      "log_no": "224534055966",
+      "title": "배당3천만원 세금 계산 종합과세와 분리과세 차이는 얼마인가",
+      "url": "https://blog.naver.com/fintech-andamiro/224534055966",
+      "published": "2026-12-28T16:47:08+09:00",
+      "date": "2026-12-28",
+      "category": "주식·ETF·경제",
+      "category_no": "63",
+      "summary": "고배당기업 배당 3,000만원을 분리과세로 계산하면 세액은 480만원입니다. 2,000만원까지 14%로 280만원, 2,000만원을 넘는 1,000만원에 20%를 적용한 200만원을 더한 값입니다(지방소득세 별도).",
+      "tags": [
+        "배당소득세율",
+        "종합과세",
+        "분리과세",
+        "금융소득2000만원",
+        "고배당분리과세",
+        "배당세금계산",
+        "금융소득종합과세",
+        "배당3천만원"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMjUx/MDAxNzk4NDQwNzU1ODQz.Fhuaiw6xLMLTJM6Ms0o_LAgeQy19MrHY2gcz5ZhdcHMg.x441EZ3WBoKMDmr_Rvldkz-0BhjRl4PWvV3D44862Scg.PNG/p6_1.png?type=s3"
+    },
+    {
+      "log_no": "224533959754",
+      "title": "고배당 분리과세 신청 방법 자동 적용이 아닌 이유는 무엇인가",
+      "url": "https://blog.naver.com/fintech-andamiro/224533959754",
+      "published": "2026-12-28T15:43:16+09:00",
+      "date": "2026-12-28",
+      "category": "주식·ETF·경제",
+      "category_no": "63",
+      "summary": "2026년 1월 1일 이후 지급받은 고배당기업 배당소득은 다른 소득과 합치지 않고 14%부터 30%까지의 세율로 분리과세를 선택할 수 있습니다. 다만 자동으로 적용되지 않습니다.",
+      "tags": [
+        "고배당분리과세",
+        "배당소득분리과세",
+        "분리과세신청",
+        "고배당기업",
+        "배당주세금",
+        "KIND공시",
+        "종합소득세신고",
+        "배당소득세율"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfNzYg/MDAxNzk4NDM3MzEzODUy.YroyAlQi2-TnJDlWFwbvUmmZCK9xtzjvG5qV_UNXn50g.ZzHunIo80tfpfzGLFX1JQxR3D8k8aTKKhzUOHCbj1GEg.PNG/p5_1.png?type=s3"
+    },
+    {
+      "log_no": "224533882532",
+      "title": "월세 세액공제 맞벌이 부부 각각 받나 합산 한도 1천만원인가",
+      "url": "https://blog.naver.com/fintech-andamiro/224533882532",
+      "published": "2026-12-28T14:49:09+09:00",
+      "date": "2026-12-28",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2026년 귀속 연말정산부터는 주소지를 달리하는 무주택 맞벌이 부부도 각자 낸 월세로 세액공제를 받을 수 있습니다. 다만 부부가 낸 월세는 합쳐서 연 1,000만원까지만 공제 대상으로 인정합니다.",
+      "tags": [
+        "월세세액공제",
+        "맞벌이월세공제",
+        "월세공제한도",
+        "연말정산",
+        "월세액세액공제",
+        "총급여8000만원",
+        "무주택세대주",
+        "2026연말정산"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTQz/MDAxNzk4NDMzNjc1NDk0.NRNBL2Ido-6-uD3CHkJKNrzJViaSHU9sSrDfijPllykg.1My2RXamZgxEN9EIhxNaw9tXYwcihke0pwjNmnb0jskg.PNG/p4_1.png?type=s3"
+    },
+    {
+      "log_no": "224533733873",
+      "title": "연금저축 세액공제 한도 600만원과 900만원 차이는 무엇인가",
+      "url": "https://blog.naver.com/fintech-andamiro/224533733873",
+      "published": "2026-12-28T13:03:47+09:00",
+      "date": "2026-12-28",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "연금저축 세액공제는 연금저축 납입액 연 600만원까지, 퇴직연금(IRP 등)을 합치면 연 900만원까지 공제 대상으로 봅니다. 공제율은 종합소득금액 4,500만원(총급여 5,500만원) 이하이면 15%, 초과이면 12%입니다.",
+      "tags": [
+        "연금저축",
+        "연금저축세액공제",
+        "IRP세액공제",
+        "연금계좌",
+        "세액공제한도",
+        "ISA만기전환",
+        "연말정산",
+        "노후준비"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTUy/MDAxNzk4NDI4MzIzNTkx.DnI3BPsAHjmmAcli7rIwxjVXtq62Uam65bjM0MwRH_kg.6BsX1Qf79LapyA9tkmxLNikm9WdlHDkWoP8i86RUnocg.PNG/p3_1_r3.png?type=s3"
+    },
+    {
+      "log_no": "224533608761",
+      "title": "연말정산 신용카드 소득공제 한도 자녀 수에 따라 얼마까지인가",
+      "url": "https://blog.naver.com/fintech-andamiro/224533608761",
+      "published": "2026-12-28T11:33:17+09:00",
+      "date": "2026-12-28",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2026년 귀속 신용카드 소득공제는 총급여의 25%를 넘는 사용액부터 계산합니다. 기본 한도는 총급여 7,000만원 이하라면 300만원, 초과라면 250만원입니다. 이번 귀속분부터는 기본공제 대상 자녀 등 요건을 충족하면 자녀 수에 따라 한도가 올라갑니다.",
+      "tags": [
+        "연말정산",
+        "신용카드소득공제",
+        "전통시장공제",
+        "대중교통공제",
+        "신용카드공제한도",
+        "자녀공제한도",
+        "2026연말정산",
+        "현금영수증공제"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTUw/MDAxNzk4NDMxMDI0NjEx.44yn_Zuigj9CjNRuprt3CTXxnS9daEIKeIRKBz4L-Zkg.Yaep92aoHKVmyCQs6J0SSzeuv4ifJBsuWzvd35_Zkhgg.PNG/p2_1.png?type=s3"
+    },
+    {
+      "log_no": "224533506349",
+      "title": "LH 공공분양 생애최초 특별공급 소득기준과 저축 600만원 조건은?",
+      "url": "https://blog.naver.com/fintech-andamiro/224533506349",
+      "published": "2026-12-28T10:29:10+09:00",
+      "date": "2026-12-28",
+      "category": "부동산·청약·대출",
+      "category_no": "76",
+      "summary": "LH 공공분양의 생애최초 특별공급은 입주자저축(청약저축 포함) 1순위이면서 납입금이 선납금을 포함해 600만원 이상인 무주택세대구성원 등에게 건설량의 15% 범위에서 공급합니다.",
+      "tags": [
+        "생애최초특별공급",
+        "LH공공분양",
+        "특별공급소득기준",
+        "저축600만원",
+        "청약통장",
+        "공공분양",
+        "무주택세대구성원",
+        "청약조건"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTM2/MDAxNzk4NDIzNDY0Nzg5.6Pr9lWr9uelakMlSRJs2ItWTthniUqAGmHaffi9KZzMg.WAt6cA5zz8mPM0BBy0q-z_6VQWyYWA7piHjaazmGydUg.PNG/p1_1_r2.png?type=s3"
+    },
     {
       "log_no": "224529303654",
       "title": "은행연합회 해킹 대출모집인 5만 9천여 명 개인정보 유출, 내 정보 확인과 2차 피해 예방",
