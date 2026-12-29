@@ -6,9 +6,30 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 153,
-  "latest": "2026-12-28T16:47:08+09:00",
+  "count": 154,
+  "latest": "2026-12-29T10:32:10+09:00",
   "posts": [
+    {
+      "log_no": "224535016277",
+      "title": "보육수당 비과세 2026 귀속 자녀 1인당 월 20만원, 자녀 2명이면 월 40만원",
+      "url": "https://blog.naver.com/fintech-andamiro/224535016277",
+      "published": "2026-12-29T10:32:10+09:00",
+      "date": "2026-12-29",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2026년 1월 1일 이후 받는 급여분부터 6세 이하 자녀의 보육수당 비과세 한도는 자녀 1인당 월 20만원입니다. 예전에는 자녀가 몇 명이든 근로자 1명당 월 20만원이었습니다.",
+      "tags": [
+        "보육수당비과세",
+        "보육수당",
+        "연말정산",
+        "2026연말정산",
+        "자녀양육세제",
+        "비과세급여",
+        "맞벌이부부",
+        "월20만원"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMTQ0/MDAxNzk4NTA1OTA1MDY5.wCBhmcY5DNV9duV7tdc-RI6g27w5vk63vEn67aDH5AEg.XJWfALMdbQEAreZG9q4ipJ0Mp1pFMQsLzzPxG99gKbwg.PNG/p2_1.png?type=s3"
+    },
     {
       "log_no": "224534055966",
       "title": "배당3천만원 세금 계산 종합과세와 분리과세 차이는 얼마인가",
