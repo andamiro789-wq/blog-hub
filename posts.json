@@ -6,9 +6,93 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 163,
-  "latest": "2026-12-30T09:31:06+09:00",
+  "count": 167,
+  "latest": "2026-12-30T13:24:13+09:00",
   "posts": [
+    {
+      "log_no": "224536607595",
+      "title": "정부24 주민등록등본 수수료, 인터넷 무료·창구 400원·무인 200원",
+      "url": "https://blog.naver.com/fintech-andamiro/224536607595",
+      "published": "2026-12-30T13:24:13+09:00",
+      "date": "2026-12-30",
+      "category": "생활금융·절약·보험",
+      "category_no": "71",
+      "summary": "주민등록등본 1통 수수료는 창구 400원, 무인민원발급기 200원, 인터넷 0원입니다. 이 금액은 신청인 본인이나 세대원이 자기 세대의 등본을 뗄 때 기준이고, 인터넷 무료는 전자문서로 받는 경우에만 해당합니다.",
+      "tags": [
+        "주민등록등본",
+        "정부24",
+        "주민등록등본수수료",
+        "무인민원발급기",
+        "인터넷발급무료",
+        "주민등록초본",
+        "정부24수수료",
+        "주민센터등본"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTMg/MDAxNzk4NjA0NDk5MjE5.BBr4iw0DMuv4chICgHgp00H1S3ur4x4yZtu8iBpdfrIg.WhxZWwJ_WxE7O1imlcXYbLf9UY613O2n4-1HkAwDz44g.PNG/%BC%C2%C5%E5-%BB%E7%C1%F8.png?type=s3"
+    },
+    {
+      "log_no": "224536588471",
+      "title": "고용24 구직급여 2026, 평균임금 60%와 상한 68,100원 계산법",
+      "url": "https://blog.naver.com/fintech-andamiro/224536588471",
+      "published": "2026-12-30T13:08:37+09:00",
+      "date": "2026-12-30",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2026년 기준 구직급여(흔히 실업급여)는 퇴직 전 평균임금의 60%로 계산하되, 하루 상한 68,100원, 하한 66,048원(8시간 기준) 범위 안에서 정해집니다.",
+      "tags": [
+        "구직급여",
+        "실업급여",
+        "구직급여계산",
+        "구직급여상한액",
+        "구직급여하한액",
+        "평균임금",
+        "고용24",
+        "소정급여일수"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTI0/MDAxNzk4NjAzMzk4NDU0.47Qllq37yeqQreSBXFe5YEIp0hmci3GC-TPJTxpg28cg.hmRmJByaZpQsbw4LdN597iK5ugad3HDxkUQJjK7iB9Ig.PNG/tu7QQeXd9VXiYsquUhCz.png?type=s3"
+    },
+    {
+      "log_no": "224536333200",
+      "title": "엔화환율·달러환율 보는 법, 환율우대 90%면 실제 환전액은 얼마",
+      "url": "https://blog.naver.com/fintech-andamiro/224536333200",
+      "published": "2026-12-30T10:00:07+09:00",
+      "date": "2026-12-30",
+      "category": "생활금융·절약·보험",
+      "category_no": "71",
+      "summary": "환율은 서울외국환중개 ‘오늘의 환율’에서 매매기준율로 확인하고, 실제 환전 금액은 그 기준율에 은행의 환전수수료(스프레드)를 더하거나 뺀 환율로 계산합니다.",
+      "tags": [
+        "환율보는법",
+        "엔화환율",
+        "달러환율",
+        "환율우대",
+        "환전수수료",
+        "매매기준율",
+        "서울외국환중개",
+        "환전계산"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMjUx/MDAxNzk4NTkyMzM5Mzg0.ziK7EhM-f7MS--Xkfe8Z34Zpdow258VYCXZz9bROylUg.2p_V36q_6SMURA3vZTT_aQl0O8qchEUi9Q7Va4SLiTIg.PNG/vFSu53gsjLbUnUBtkh9C.png?type=s3"
+    },
+    {
+      "log_no": "224536329972",
+      "title": "대출이자계산기 사용법, 원리금균등·원금균등 총이자 차이 비교",
+      "url": "https://blog.naver.com/fintech-andamiro/224536329972",
+      "published": "2026-12-30T09:57:46+09:00",
+      "date": "2026-12-30",
+      "category": "부동산·청약·대출",
+      "category_no": "76",
+      "summary": "대출이자계산기는 금융감독원 「주택담보대출 계산기」에서 무료로 쓸 수 있습니다. 같은 대출금액·금리·기간이라도 상환방식에 따라 총이자가 달라지므로, 상환방법을 바꿔 가며 결과를 비교하는 것이 먼저입니다.",
+      "tags": [
+        "대출이자계산기",
+        "원리금균등",
+        "원금균등",
+        "대출이자",
+        "총이자비교",
+        "금융감독원",
+        "대출상환방식",
+        "주택담보대출"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTEx/MDAxNzk4NTkyMTg4MzE2.wVBj1o2EJmOIWzyYv-WN3ffLFMjU4pG5zjl0zlNx-mQg.JomucxCChbmdEqKkXuaZQmRiiILeBOTCvNIBd7Pwqeog.PNG/HTZWxVeU4hnnHDNLWAUT.png?type=s3"
+    },
     {
       "log_no": "224536294216",
       "title": "2027년 증시 첫 거래일 1월 4일, 코스피 10시 개장과 연말 휴장",
