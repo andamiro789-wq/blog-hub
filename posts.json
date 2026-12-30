@@ -6,9 +6,93 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 159,
-  "latest": "2026-12-29T13:47:02+09:00",
+  "count": 163,
+  "latest": "2026-12-30T09:31:06+09:00",
   "posts": [
+    {
+      "log_no": "224536294216",
+      "title": "2027년 증시 첫 거래일 1월 4일, 코스피 10시 개장과 연말 휴장",
+      "url": "https://blog.naver.com/fintech-andamiro/224536294216",
+      "published": "2026-12-30T09:31:06+09:00",
+      "date": "2026-12-30",
+      "category": "주식·ETF·경제",
+      "category_no": "63",
+      "summary": "2027년 첫 증시 거래일은 1월 4일(월)이고, 이날 코스피 정규장은 평소보다 1시간 늦은 오전 10시에 열려 오후 3시 30분에 끝납니다. 올해 증시는 12월 30일(수)이 마지막 거래일이고 12월 31일(목)은 연말 휴장일입니다.",
+      "tags": [
+        "코스피",
+        "증시개장",
+        "2027년증시",
+        "1월4일개장",
+        "연말휴장",
+        "배당락일",
+        "주식시장",
+        "증시일정"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTAg/MDAxNzk4NTkwNjA3Njcz.ioJ1FVxPdUji2pm3wHAi3e8m1FTcBjzrijfOKueMVNQg.2LYwqFUkpzgODsGs7yoey1_ixBIBYH9dST3mrp_ybN8g.PNG/cajXturoLJCpVd9LoaQm.png?type=s3"
+    },
+    {
+      "log_no": "224536282005",
+      "title": "인터넷등기소 수수료 인상, 열람 1,100원·발급 1,400원 확인",
+      "url": "https://blog.naver.com/fintech-andamiro/224536282005",
+      "published": "2026-12-30T09:21:08+09:00",
+      "date": "2026-12-30",
+      "category": "부동산·청약·대출",
+      "category_no": "76",
+      "summary": "2026년 11월 23일부터 인터넷등기소에서 등기기록을 열람하는 수수료는 700원에서 1,100원으로, 등기사항증명서를 발급받는 수수료는 1,000원에서 1,400원으로 400원씩 올랐습니다. 등기소를 방문하면 열람과 발급 모두 1,200원에서 1,600원이 됩니다.",
+      "tags": [
+        "인터넷등기소",
+        "등기부등본",
+        "등기사항증명서",
+        "등기부등본열람",
+        "등기부등본수수료",
+        "등기수수료인상",
+        "부동산계약",
+        "전세계약"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMjAx/MDAxNzk4NTg5OTgwNjE3.m1cFpGMGZurPFkBSHBlLx5S0sy8_9BazsWUqhLJNV6kg.tWotOTo6pm5lgCDJvCCAmEVo0WGjlmns3mtKJcyeLQ4g.PNG/2aTSoFtqtzR5kVzhfRDv.png?type=s3"
+    },
+    {
+      "log_no": "224536270953",
+      "title": "연말정산 미리보기 종료, 간소화 자료와 예상액 차이 점검 순서",
+      "url": "https://blog.naver.com/fintech-andamiro/224536270953",
+      "published": "2026-12-30T09:11:53+09:00",
+      "date": "2026-12-30",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2026년 귀속 연말정산 미리보기가 12월 18일(금)에 끝났습니다. 미리보기에서 본 환급액은 확정 금액이 아닌 예상세액이고, 2027년 1월 15일(금) 개통 예정인 연말정산 간소화 서비스에서 실제 공제자료를 확인하면 금액이 달라질 수 있습니다.",
+      "tags": [
+        "연말정산",
+        "연말정산간소화",
+        "연말정산미리보기",
+        "간소화서비스",
+        "일괄제공",
+        "연말정산일정",
+        "조회되지않는의료비",
+        "2026귀속연말정산"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMjU3/MDAxNzk4NTg5Mzc4NzU5.MkrDHUu6KIiyUYU6qZuG7eRobczsRDb2-ld9YfbUheMg.oBsMXoT-U3Ep5miHu5CvbJxA7OSZx1-fFB1S8QDjl78g.PNG/VLQxpMDAnZUWan7HkJXS.png?type=s3"
+    },
+    {
+      "log_no": "224536242194",
+      "title": "국민연금 보험료율 10% 인상, 월급 300만원이면 내는 돈은 얼마 늘까",
+      "url": "https://blog.naver.com/fintech-andamiro/224536242194",
+      "published": "2026-12-30T08:44:30+09:00",
+      "date": "2026-12-30",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "2027년 1월분부터 국민연금 보험료율이 9.5%에서 10%로 오릅니다. 직장인(사업장가입자)은 이 보험료를 본인과 회사가 절반씩 내기 때문에 본인부담률이 4.75%에서 5.00%로 바뀌고, 기준소득월액이 300만원이면 월 142,500원에서 150,000원으로…",
+      "tags": [
+        "국민연금",
+        "국민연금보험료율",
+        "2027국민연금",
+        "국민연금10퍼센트",
+        "기준소득월액",
+        "국민연금계산",
+        "직장인4대보험",
+        "지역가입자보험료"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfNzgg/MDAxNzk4NTg3NjI0ODAz.GajPydzaL9vQutnxGu94Aj5LuGm9RpmSVpbdOu43gS8g.5I2nz0vygSkYCXqD7wyeaiJ2Z_dt7kXnH0_hDOwAZcgg.PNG/oCsXkyGyLXpDQJiJhnbJ.png?type=s3"
+    },
     {
       "log_no": "224535274377",
       "title": "교육비 세액공제 2026 귀속 예체능 학원비·대학생 요건은?",
