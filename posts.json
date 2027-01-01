@@ -6,9 +6,259 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 168,
-  "latest": "2027-01-01T09:15:24+09:00",
+  "count": 180,
+  "latest": "2027-01-01T21:36:16+09:00",
   "posts": [
+    {
+      "log_no": "224539744503",
+      "title": "인스팅트 AI 업무 자동화, 자료 조사부터 근거 있는 보고서 작성까지",
+      "url": "https://blog.naver.com/fintech-andamiro/224539744503",
+      "published": "2027-01-01T21:36:16+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "인스팅트에게 질문만 하지 말고 조사 범위, 출처 검증 방법, 보고서 형식까지 한 번에 지정하면 검색 결과를 일할 수 있는 자료로 바꾸는 데 도움이 됩니다.",
+      "tags": [
+        "인스팅트AI",
+        "Instinct",
+        "AI비서",
+        "AI에이전트",
+        "업무자동화",
+        "인스팅트초대링크",
+        "AI활용법",
+        "보고서작성"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTgg/MDAxNzk4ODA3MjQzMjMy.xEB2HFwGqdunV5kKmDrhxN6TB_jGhlatI7QdpEfC8qgg.D1OPICg_dEMRQ__-2UKZymZzj00tfwQipxA97G-Jppkg.PNG/research-01.png?type=s3"
+    },
+    {
+      "log_no": "224539736542",
+      "title": "네이버 버드 AI 활용법, 가격 알림과 예산 관리를 연결하는 쇼핑 비서",
+      "url": "https://blog.naver.com/fintech-andamiro/224539736542",
+      "published": "2027-01-01T21:28:05+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "표시 가격이 아닌 배송비 포함 실제 결제 금액을 기준으로 가격 알림을 받고, 남은 소비 예산까지 확인하면 할인에 휘둘리지 않는 쇼핑에 도움이 됩니다. 76,000원짜리 이어폰과 79,000원짜리 이어폰이 나란히 보입니다.",
+      "tags": [
+        "버드AI",
+        "네이버버드",
+        "Bird",
+        "AI쇼핑비서",
+        "가격알림",
+        "소비습관",
+        "버드초대링크",
+        "AI활용법"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMyAg/MDAxNzk4ODA2NDQwOTc3.RHQnjDMDgJwYL2RrZut7lYqUmWd7DPnILXOhvR9c5Q4g.FWtKdCMVVdq1ln5gYyHv3FIpIyTXACNTCDqHRlGdzm4g.PNG/bird-01.png?type=s3"
+    },
+    {
+      "log_no": "224539731380",
+      "title": "키링 AI 전화 대행, 세탁기 수리 문의부터 방문 예약까지 맡기는 법",
+      "url": "https://blog.naver.com/fintech-andamiro/224539731380",
+      "published": "2027-01-01T21:22:46+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "공식 고객센터 전화 문의부터 출장비 비교, 웹 예약 준비까지. 키링에게 맡길 일과 직접 승인할 일을 나눠 보세요. 접수번호부터 적어 놓았는데, 정작 고객센터에 연결되기까지 오래 걸리는 상황을 떠올려 보세요.",
+      "tags": [
+        "키링AI",
+        "Keyring",
+        "AI전화대행",
+        "AI비서",
+        "가전수리문의",
+        "고객센터",
+        "키링초대링크",
+        "AI활용법"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTIg/MDAxNzk4ODA2MDk3Mjgz.DtIfhMtKwDgKQvn9CHCkiiy5kk6PdMkv3Y6Wtdkir-sg.FdpwILsdn1F5-DpKTtWL-tqT-FwJaz_W4on-3SFxi2sg.PNG/keyring-01-1000.png?type=s3"
+    },
+    {
+      "log_no": "224539691514",
+      "title": "부이(Vooy) AI 제대로 쓰는 5가지, 검색부터 실제 실행까지",
+      "url": "https://blog.naver.com/fintech-andamiro/224539691514",
+      "published": "2027-01-01T20:43:58+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "부이(Vooy)는 웹 실행과 기억, AI 협업, 전화, 레시피를 한곳에서 활용하도록 만든 개인 AI입니다. AI가 답을 잘하는 것과 내 일을 끝내주는 것은 다릅니다. 상품을 비교해 줬다고 해서 구매한 것이 아니고, 식당을 찾았다고 예약이 된 것도 아니죠.",
+      "tags": [
+        "부이AI",
+        "Vooy",
+        "AI에이전트",
+        "AI활용법",
+        "그룹AI",
+        "부이초대코드",
+        "AI업무자동화",
+        "AI레시피"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjg0/MDAxNzk4ODA1MzI4MTEx.bE7h8noRUrbGaocUFrZHRTrXxAd1tZWNjwAxTre7rQ0g.oJ-GwoQZA14_Rps9htrw38jPr_SlUoDGexx1jGh0bAQg.PNG/vooy-new-01-1000.png?type=s3"
+    },
+    {
+      "log_no": "224539649571",
+      "title": "뮤즈 AI 활용법, 흩어진 협업 문의를 내 업무 관리표로 바꾸기",
+      "url": "https://blog.naver.com/fintech-andamiro/224539649571",
+      "published": "2027-01-01T20:01:21+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "문의 분류 → 조건 비교 → 업무판 → 회신 승인 인스타그램 DM에는 협업 제안, 메일에는 거래처 자료, 캘린더에는 마감 일정. 1인 창작자나 소규모 사업자라면 하나의 일을 처리하기 위해 앱 세 개를 계속 오가게 됩니다.",
+      "tags": [
+        "뮤즈AI",
+        "Muse",
+        "메타AI",
+        "인스타그램",
+        "AI활용법",
+        "AI에이전트",
+        "뮤즈초대코드",
+        "업무관리"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTgg/MDAxNzk4ODA1Mjk0MTY4.7BJbAh6raQzxGMHrUqUegVog2usgNexwKg8F4lcsojwg.I4dcQ-xO4z9vRn70AJ5Zvy5dRShyWdFoAPQ0oW5KUokg.PNG/muse-revised-01-1000.png?type=s3"
+    },
+    {
+      "log_no": "224539634683",
+      "title": "피클 AI 활용법, 내 비서와 친구 비서로 원고 인계까지 끝내기",
+      "url": "https://blog.naver.com/fintech-andamiro/224539634683",
+      "published": "2027-01-01T19:45:22+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "자료 보냈어?” “어느 파일이 최신이야?” “수정 끝났으면 알려줘.” 두 사람이 하나의 프로젝트를 진행할 때 실제 일보다 확인하는 대화가 더 많아지기도 합니다.",
+      "tags": [
+        "피클AI",
+        "Pickle",
+        "AI비서",
+        "AI활용법",
+        "피클초대링크",
+        "AI에이전트",
+        "업무자동화",
+        "업무인계"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfOTIg/MDAxNzk4ODA1MzIyNzY0.1TN5zLh2kMg1dCzN1F_c-fY6tJD_CfwFaTU3cHTo2ZMg.3iIaaMiqy-CK3PILwtGKyjbMPpxlwYK_cumn9sdgCAUg.PNG/pickle-revised-01-1000.png?type=s3"
+    },
+    {
+      "log_no": "224539518925",
+      "title": "큐(Cue) AI 활용법, 견적서 비교부터 거래처 회신까지 맡기기",
+      "url": "https://blog.naver.com/fintech-andamiro/224539518925",
+      "published": "2027-01-01T17:32:11+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "핵심: 견적서 비교와 보완 문의는 큐에게, 미정 비용 확인과 최종 발주·메일 발송은 직접 검토하세요. 견적서 세 장을 받았는데 어느 업체가 실제로 저렴한지 한눈에 들어오지 않을 때가 있습니다.",
+      "tags": [
+        "큐AI",
+        "Cue",
+        "Manus",
+        "AI에이전트",
+        "업무자동화",
+        "큐초대링크",
+        "견적서비교",
+        "구매관리"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTgg/MDAxNzk4ODA1MjIyNjM5.BJBc52jkINPZC7qhi0U74CpRvv6V9ODj-M8JPV9P1wMg.oT0559LSZ2r33XxatfnZGGlMJEMiWRhBTEA2y7LKqcwg.PNG/cue-rev-01-1000.png?type=s3"
+    },
+    {
+      "log_no": "224539321822",
+      "title": "예금금리 비교 전, 예금자보호 1억원 원금과 이자 확인법",
+      "url": "https://blog.naver.com/fintech-andamiro/224539321822",
+      "published": "2027-01-01T14:13:02+09:00",
+      "date": "2027-01-01",
+      "category": "생활금융·절약·보험",
+      "category_no": "71",
+      "summary": "예금금리를 비교하기 전에 먼저 확인할 것이 있습니다. 내가 넣은 예금이 어디까지 보호되는지입니다. 2025년 9월 1일부터 예금보호한도가 1인당 1억원으로 올라갔습니다.",
+      "tags": [
+        "예금자보호",
+        "예금자보호한도",
+        "예금보험공사",
+        "예금자보호1억원",
+        "예금자보호법",
+        "정기예금",
+        "예적금",
+        "퇴직연금예금자보호"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTgy/MDAxNzk4Nzc2NDM5NTI1.0sU6AvOaYX81yc2ArSzAiugWumKxHtgZBDJFngaT-DMg.VIw32tF-O_9FLkujPVQb1nN1heE773sgyrjVp7QIAjwg.PNG/wvOvr9_b-MTz_1.png?type=s3"
+    },
+    {
+      "log_no": "224539243741",
+      "title": "가족관계증명서 일반·상세·특정, 어떤 걸 발급해야 하나요?",
+      "url": "https://blog.naver.com/fintech-andamiro/224539243741",
+      "published": "2027-01-01T12:52:22+09:00",
+      "date": "2027-01-01",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "가족관계증명서는 한 종류가 아니라 일반·상세·특정 세 가지로 발급됩니다. 일반은 본인과 부모, 배우자, 생존한 현재의 혼인 중의 자녀까지, 상세는 거기에 모든 자녀를 더한 것, 특정은 상세 기재사항 중 신청인이 선택한 사항만담은 것입니다.",
+      "tags": [
+        "가족관계증명서",
+        "가족관계증명서일반",
+        "가족관계증명서상세",
+        "가족관계증명서특정",
+        "가족관계증명서발급",
+        "가족관계증명서수수료",
+        "전자가족관계등록시스템",
+        "정부24"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTQ2/MDAxNzk4NzcxMzczNDE3.e1a2N85Cll9WJ8LES1uFJY3FM-HnlQupB5J1snwiUWUg.h3L63ZZ269JrS9zIkaLAfok3c1N4ISsptiQ3eDWi3KIg.PNG/0x9__vfgT3zj_1.png?type=s3"
+    },
+    {
+      "log_no": "224539159237",
+      "title": "제미나이 파일 첨부, 한 번에 최대 몇 개까지 되나요?",
+      "url": "https://blog.naver.com/fintech-andamiro/224539159237",
+      "published": "2027-01-01T11:30:50+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "제미나이(Gemini) 앱은 한 번의 프롬프트에 파일을 최대 10개까지 첨부할 수 있습니다(사용 가능 여부에 따라 다름). 동영상은 1개 2GB, 그 밖의 파일은 1개 100MB까지이고, 첨부할 수 있는 총 동영상 길이는 5분, 총 오디오 길이는 10분입니다.",
+      "tags": [
+        "제미나이",
+        "Gemini",
+        "제미나이파일첨부",
+        "제미나이사용법",
+        "제미나이한도",
+        "구글제미나이",
+        "AI파일업로드",
+        "제미나이요금제"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTYy/MDAxNzk4NzY5MjQ5NDEz.1wx8LZXzBj5Kv9-8It5WUBJ2YogVwtnAcSxj2Q9xw2Ug.wxqh2Lem4nYCB5Iu-ejjNDLYBh8_z6qyEuDC4LhA7U4g.PNG/kOKrHAG7BCXX_1.png?type=s3"
+    },
+    {
+      "log_no": "224539125204",
+      "title": "청약홈 신청 전, 모집공고문에서 먼저 확인할 것은?",
+      "url": "https://blog.naver.com/fintech-andamiro/224539125204",
+      "published": "2027-01-01T11:00:03+09:00",
+      "date": "2027-01-01",
+      "category": "부동산·청약·대출",
+      "category_no": "76",
+      "summary": "청약홈에서 신청 버튼을 누르기 전에 멈춰 볼 곳이 있습니다.당첨된 뒤에 자격이 안 맞는 것을 알면 되돌리기 어렵습니다. 공고문, 과거 당첨 이력, 주택 소유 여부 순서로 확인합니다. 가장 먼저 볼 것은 내가 신청할 단지의 입주자모집공고문입니다.",
+      "tags": [
+        "청약홈",
+        "주택청약",
+        "입주자모집공고",
+        "재당첨제한",
+        "무주택기준",
+        "청약자격",
+        "아파트청약"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTQw/MDAxNzk4NzY1NjI3NDgw.wmnpikUX7wvgpW_4sCQjV4ebpmoIxpkdy5vOO_5axksg.6TmQHEmt7AbwawA7Lsq7uU3YtJW1yLbLMNP0KV5pDJYg.PNG/tfqtgm7h14I9_1.png?type=s3"
+    },
+    {
+      "log_no": "224539067913",
+      "title": "홈택스 원천징수영수증 이직 후 조회, PC·손택스 경로와 전 직장 합산 제출 순서",
+      "url": "https://blog.naver.com/fintech-andamiro/224539067913",
+      "published": "2027-01-01T10:01:48+09:00",
+      "date": "2027-01-01",
+      "category": "세금·지원금·정책",
+      "category_no": "65",
+      "summary": "전 직장 원천징수영수증 내 주세요.” 새 회사에서 이 말을 들었는데 전 직장에 다시 연락하기가 망설여질 수 있습니다. 먼저 홈택스에서 확인하는 순서를 알려드립니다.",
+      "tags": [
+        "홈택스",
+        "원천징수영수증",
+        "이직",
+        "연말정산",
+        "손택스",
+        "지급명세서",
+        "종합소득세"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjM3/MDAxNzk4NzYzMDEwNzAx.QMpWY22mtAmZN5FTsuWlJgee0Ewjz2DT_hxMgaP9YGUg.8Vy0l3T-OWE00VQ6Rl4Bse65-d5rUDlYiwBIGDwC6mMg.PNG/pAf63AgFS1tb_1.png?type=s3"
+    },
     {
       "log_no": "224539028521",
       "title": "삼성전자주가 176,100원, 12월 30일 종가와 1월 4일 개장 전 확인할 것",
