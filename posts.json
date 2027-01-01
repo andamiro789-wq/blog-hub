@@ -6,9 +6,29 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 167,
-  "latest": "2026-12-30T13:24:13+09:00",
+  "count": 168,
+  "latest": "2027-01-01T09:15:24+09:00",
   "posts": [
+    {
+      "log_no": "224539028521",
+      "title": "삼성전자주가 176,100원, 12월 30일 종가와 1월 4일 개장 전 확인할 것",
+      "url": "https://blog.naver.com/fintech-andamiro/224539028521",
+      "published": "2027-01-01T09:15:24+09:00",
+      "date": "2027-01-01",
+      "category": "주식·ETF·경제",
+      "category_no": "63",
+      "summary": "삼성전자주가를 검색했는데 숫자가 화면마다 다르게 보일 때가 있습니다. 2026년 마지막 거래일 종가부터 정리합니다. 다음 장이 열리기 전에 볼 항목도 함께 담았습니다. 12월 30일(수) 삼성전자 정규장 종가는 176,100원입니다.",
+      "tags": [
+        "삼성전자주가",
+        "삼성전자",
+        "삼성전자종가",
+        "증시개장",
+        "1월4일개장",
+        "주식시간",
+        "연말휴장"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTEy/MDAxNzk4NzYwNjQ4NTEz.k3OLTEeGvLUvCtTG4ou5BHL2iUHntXZ0tMUMWv5tUc8g.O1WDKcfjdyUrkpH1amqoTieF-nzJ4m52SpQEcwVqjCQg.PNG/wPlECmG4eb9N_1.png?type=s3"
+    },
     {
       "log_no": "224536607595",
       "title": "정부24 주민등록등본 수수료, 인터넷 무료·창구 400원·무인 200원",
