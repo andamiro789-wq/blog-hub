@@ -6,29 +6,50 @@
     "url": "https://blog.naver.com/fintech-andamiro",
     "rss": "https://rss.blog.naver.com/fintech-andamiro.xml"
   },
-  "count": 180,
-  "latest": "2027-01-01T21:36:16+09:00",
+  "count": 181,
+  "latest": "2027-01-01T21:47:48+09:00",
   "posts": [
     {
+      "log_no": "224539756071",
+      "title": "마키 AI 활용법, 가족 생일 준비를 세 역할로 나누는 방법",
+      "url": "https://blog.naver.com/fintech-andamiro/224539756071",
+      "published": "2027-01-01T21:47:48+09:00",
+      "date": "2027-01-01",
+      "category": "AI·디지털 활용법",
+      "category_no": "81",
+      "summary": "가족 생일을 준비할 때 케이크는 어디에 주문할지, 장은 무엇을 볼지, 준비물은 챙겼는지 하나씩 확인해야 합니다. 마키(MAKi)를 처음 쓴다면 일상에서 역할을 나누고 준비 결과를 한곳에 모으는 방식부터 시작해 보세요. 마키는 MARKHUB의 AI 직원 서비스입니다.",
+      "tags": [
+        "마키AI",
+        "MAKi",
+        "AI직원",
+        "마크헙",
+        "마키초대링크",
+        "AI활용법",
+        "생활AI",
+        "생일준비"
+      ],
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTEw/MDAxNzk4ODA5MjUxNzEx.rOj18YgOqbr0_WWvnkP20iHosPr-wtfVd9FOYsvUVoAg.qH7lOkQbq1C2_XD3J8kv5lALx0I1mv1SStcg4YMoSJkg.PNG/maki-01.png?type=s3"
+    },
+    {
       "log_no": "224539744503",
-      "title": "인스팅트 AI 업무 자동화, 자료 조사부터 근거 있는 보고서 작성까지",
+      "title": "인스팅트 AI 활용법, 무료 문화생활 정보를 한 장으로 정리하는 법",
       "url": "https://blog.naver.com/fintech-andamiro/224539744503",
       "published": "2027-01-01T21:36:16+09:00",
       "date": "2027-01-01",
       "category": "AI·디지털 활용법",
       "category_no": "81",
-      "summary": "인스팅트에게 질문만 하지 말고 조사 범위, 출처 검증 방법, 보고서 형식까지 한 번에 지정하면 검색 결과를 일할 수 있는 자료로 바꾸는 데 도움이 됩니다.",
+      "summary": "이번 주말 무료 전시나 박물관 문화행사를 찾아보고 싶다면 인스팅트 AI에 공식 자료 조사, 관람 조건 비교, 한 장 요약까지 함께 요청해 보세요. 주말마다 새로운 경험을 해 보고 싶어도 어디서 무엇을 하는지 일일이 검색하기는 쉽지 않죠.",
       "tags": [
         "인스팅트AI",
         "Instinct",
         "AI비서",
         "AI에이전트",
-        "업무자동화",
         "인스팅트초대링크",
         "AI활용법",
-        "보고서작성"
+        "보고서작성",
+        "무료문화생활"
       ],
-      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTgg/MDAxNzk4ODA3MjQzMjMy.xEB2HFwGqdunV5kKmDrhxN6TB_jGhlatI7QdpEfC8qgg.D1OPICg_dEMRQ__-2UKZymZzj00tfwQipxA97G-Jppkg.PNG/research-01.png?type=s3"
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTY3/MDAxNzk4ODA5Mjg4NzM0.oPfsgTX3PqjALVkogJv0zW4XcZAi02EzEsYzfct4Z7gg.HMNPeO6gzVDDVhuYNll2r1Iu4VbvtkzXPkAl3i6D5Dkg.PNG/life-01.png?type=s3"
     },
     {
       "log_no": "224539736542",
@@ -74,34 +95,34 @@
     },
     {
       "log_no": "224539691514",
-      "title": "부이(Vooy) AI 제대로 쓰는 5가지, 검색부터 실제 실행까지",
+      "title": "부이 AI 활용법 5가지, 동네 무료 문화강좌 찾고 참여하기",
       "url": "https://blog.naver.com/fintech-andamiro/224539691514",
       "published": "2027-01-01T20:43:58+09:00",
       "date": "2027-01-01",
       "category": "AI·디지털 활용법",
       "category_no": "81",
-      "summary": "부이(Vooy)는 웹 실행과 기억, AI 협업, 전화, 레시피를 한곳에서 활용하도록 만든 개인 AI입니다. AI가 답을 잘하는 것과 내 일을 끝내주는 것은 다릅니다. 상품을 비교해 줬다고 해서 구매한 것이 아니고, 식당을 찾았다고 예약이 된 것도 아니죠.",
+      "summary": "부이(Vooy)는 동네 강좌 검색부터 기억·AI 협업·전화·레시피를 활용할 수 있는 개인 AI입니다. “집 근처에서 이번 주말에 배울 만한 게 없을까?” 도서관에서 그림을 배우거나 평생학습관의 무료 스마트폰 수업을 들어 보고 싶을 때, 일일이 공지사항을 찾아보는 것도…",
       "tags": [
-        "부이AI",
         "Vooy",
         "AI에이전트",
         "AI활용법",
-        "그룹AI",
-        "부이초대코드",
-        "AI업무자동화",
-        "AI레시피"
+        "부이",
+        "개인AI비서",
+        "문화강좌",
+        "평생학습",
+        "초대코드"
       ],
-      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjg0/MDAxNzk4ODA1MzI4MTEx.bE7h8noRUrbGaocUFrZHRTrXxAd1tZWNjwAxTre7rQ0g.oJ-GwoQZA14_Rps9htrw38jPr_SlUoDGexx1jGh0bAQg.PNG/vooy-new-01-1000.png?type=s3"
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjgg/MDAxNzk4ODA5NDMyMzk4.Pjsk-JroeaeL5YJikJfE5YwZaYAUWwblBxcLkh0a1tsg.5YgMxJdJRLEgXX65Crsuj6Wt6HFpbn7jTD4pCHKQp74g.PNG/vooy-life-01.png?type=s3"
     },
     {
       "log_no": "224539649571",
-      "title": "뮤즈 AI 활용법, 흩어진 협업 문의를 내 업무 관리표로 바꾸기",
+      "title": "뮤즈 AI 활용법, 가족 일정과 주말 계획을 한 번에 정리하기",
       "url": "https://blog.naver.com/fintech-andamiro/224539649571",
       "published": "2027-01-01T20:01:21+09:00",
       "date": "2027-01-01",
       "category": "AI·디지털 활용법",
       "category_no": "81",
-      "summary": "문의 분류 → 조건 비교 → 업무판 → 회신 승인 인스타그램 DM에는 협업 제안, 메일에는 거래처 자료, 캘린더에는 마감 일정. 1인 창작자나 소규모 사업자라면 하나의 일을 처리하기 위해 앱 세 개를 계속 오가게 됩니다.",
+      "summary": "가족 일정 → 이동 확인 → 날씨별 대안 → 준비물 뮤즈(Muse)는 매번 질문을 바꾸어 검색하기보다 한 가지 목표와 필요한 조건을 먼저 알려 주면 일정 정리, 정보 검색, 생활 계획을 함께 정리할 수 있는 개인 AI 에이전트입니다.",
       "tags": [
         "뮤즈AI",
         "Muse",
@@ -110,19 +131,21 @@
         "AI활용법",
         "AI에이전트",
         "뮤즈초대코드",
-        "업무관리"
+        "업무관리",
+        "가족일정",
+        "주말계획"
       ],
-      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTgg/MDAxNzk4ODA1Mjk0MTY4.7BJbAh6raQzxGMHrUqUegVog2usgNexwKg8F4lcsojwg.I4dcQ-xO4z9vRn70AJ5Zvy5dRShyWdFoAPQ0oW5KUokg.PNG/muse-revised-01-1000.png?type=s3"
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTgz/MDAxNzk4ODA5MDMzODQ5.nzsU5kXgeBFZ6_ADB4lQMBNewwb3mZK7EDbLxiEAaxgg.s4KMqoKgryXesl-nkFoR9DIfc8RbPPbeghnRDg7Ljpwg.PNG/muse-life-01.png?type=s3"
     },
     {
       "log_no": "224539634683",
-      "title": "피클 AI 활용법, 내 비서와 친구 비서로 원고 인계까지 끝내기",
+      "title": "피클 AI 활용법, 친구와 여행 약속도 비서끼리 소통하기",
       "url": "https://blog.naver.com/fintech-andamiro/224539634683",
       "published": "2027-01-01T19:45:22+09:00",
       "date": "2027-01-01",
       "category": "AI·디지털 활용법",
       "category_no": "81",
-      "summary": "자료 보냈어?” “어느 파일이 최신이야?” “수정 끝났으면 알려줘.” 두 사람이 하나의 프로젝트를 진행할 때 실제 일보다 확인하는 대화가 더 많아지기도 합니다.",
+      "summary": "친구와 여행을 준비할 때, 내 AI에게 먼저 부탁해 보세요. 피클(Pickle)은 내 AI와 친구의 AI가 따로 대화하는 기능을 안내하고 있습니다. 만나기로 한 날짜나 장소, 함께 가져올 준비물을 전달하고 회신을 확인할 수 있죠.",
       "tags": [
         "피클AI",
         "Pickle",
@@ -130,31 +153,31 @@
         "AI활용법",
         "피클초대링크",
         "AI에이전트",
-        "업무자동화",
-        "업무인계"
+        "여행준비",
+        "친구와약속"
       ],
-      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfOTIg/MDAxNzk4ODA1MzIyNzY0.1TN5zLh2kMg1dCzN1F_c-fY6tJD_CfwFaTU3cHTo2ZMg.3iIaaMiqy-CK3PILwtGKyjbMPpxlwYK_cumn9sdgCAUg.PNG/pickle-revised-01-1000.png?type=s3"
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTM0/MDAxNzk4ODA5MTk1NzI4.fyJrYRdRZf8EgogatIR2kosfabj7s5caxzI3q3SOl0Qg.6TEct4Gye27Cnm-hpu1vOnE_dwKW2jocBJpa-FYjhcQg.PNG/pickle-life-01-1000.png?type=s3"
     },
     {
       "log_no": "224539518925",
-      "title": "큐(Cue) AI 활용법, 견적서 비교부터 거래처 회신까지 맡기기",
+      "title": "큐(Cue) AI 활용법, 이사 견적 3장 비교해 추가비용 찾기",
       "url": "https://blog.naver.com/fintech-andamiro/224539518925",
       "published": "2027-01-01T17:32:11+09:00",
       "date": "2027-01-01",
       "category": "AI·디지털 활용법",
       "category_no": "81",
-      "summary": "핵심: 견적서 비교와 보완 문의는 큐에게, 미정 비용 확인과 최종 발주·메일 발송은 직접 검토하세요. 견적서 세 장을 받았는데 어느 업체가 실제로 저렴한지 한눈에 들어오지 않을 때가 있습니다.",
+      "summary": "핵심: 이사 견적 3장은 큐로 비교하고, 추가비용과 최종 계약은 직접 확인하세요. 이사를 준비하면서 여러 이사 업체의 견적서를 받아 보면 어느 곳이 실제로 저렴한지 알기 어렵습니다.",
       "tags": [
         "큐AI",
         "Cue",
         "Manus",
         "AI에이전트",
-        "업무자동화",
         "큐초대링크",
         "견적서비교",
-        "구매관리"
+        "이사견적",
+        "생활비절약"
       ],
-      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTgg/MDAxNzk4ODA1MjIyNjM5.BJBc52jkINPZC7qhi0U74CpRvv6V9ODj-M8JPV9P1wMg.oT0559LSZ2r33XxatfnZGGlMJEMiWRhBTEA2y7LKqcwg.PNG/cue-rev-01-1000.png?type=s3"
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTgg/MDAxNzk4ODA5MTgyODE5.MBJdK7H0Q8gNbJ9ok6CN74y7bf3ET_Wdw5jySJDKlWQg.WVJgaiNa6C0Oy1SgYDSHHWLTma0ofKiO-f1JMc8udGAg.PNG/cue-life-01.png?type=s3"
     },
     {
       "log_no": "224539321822",
